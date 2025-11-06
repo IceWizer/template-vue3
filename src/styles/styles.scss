@@ -1,0 +1,49 @@
+:root {
+    --color-primary-green: 12, 199, 15;
+    --color-on-primary-green: 255, 255, 255;
+
+    --color-primary-blue: 15, 12, 199;
+    --color-on-primary-blue: 255, 255, 255;
+
+    --color-secondary-green: 144, 249, 146;
+    --color-on-secondary-green: 0, 0, 0;
+
+    --color-secondary-blue: 146, 144, 249;
+    --color-on-secondary-blue: 0, 0, 0;
+
+    --color-secondary-red: 249, 146, 144;
+    --color-on-secondary-red: 0, 0, 0;
+
+    --color-background-primary: 255, 255, 255;
+    --color-on-background-primary: 0, 0, 0;
+
+    --color-background-secondary: 240, 240, 240;
+    --color-on-background-secondary: 0, 0, 0;
+
+    --color-background-tertiary: 220, 220, 220;
+    --color-on-background-tertiary: 0, 0, 0;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+#app {
+    height: 100%;
+    width: 100%;
+}
+
+.h-full {
+    height: 100%;
+}
+
+.w-full {
+    width: 100%;
+}

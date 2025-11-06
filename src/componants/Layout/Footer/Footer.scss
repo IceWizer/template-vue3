@@ -1,0 +1,19 @@
+.--i-footer {
+    height: 100px;
+    background-color: rgb(var(--color-background-primary));
+    color: rgb(var(--color-on-background-primary));
+    padding: 20px 0;
+
+    & .--i-footer-content {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: max(300px, 80%);
+        height: 100%;
+        margin: 0 auto;
+        box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+        padding: 20px;
+        border-radius: 15px;
+    }
+}
