@@ -1,0 +1,43 @@
+@use "sass:map";
+
+.button {
+    background-color: transparent;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+
+    &.button-flat &.button-primary-green {
+        background-color: transparent;
+        color: rgb(var(--color-primary-green));
+    }
+
+    &.button-flat &.button-primary-blue {
+        background-color: transparent;
+        color: rgb(var(--color-primary-blue));
+    }
+    
+    &.button-outlined &.button-primary-green {
+        background-color: transparent;
+        color: rgb(var(--color-on-primary-green));
+        border: 1px solid rgb(var(--color-primary-green));
+    }
+
+    &.button-outlined &.button-primary-blue {
+        background-color: transparent;
+        color: rgb(var(--color-on-primary-blue));
+        border: 1px solid rgb(var(--color-primary-blue));
+    }
+
+    &.button-filled &.button-primary-green {
+        background-color: rgb(var(--color-primary-green));
+        color: rgb(var(--color-on-primary-green));
+    }
+
+    &.button-filled &.button-primary-blue {
+        background-color: rgb(var(--color-primary-blue));
+        color: rgb(var(--color-on-primary-blue));
+    }
+}

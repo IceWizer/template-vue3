@@ -1,5 +1,6 @@
 <template>
-  <button :class="['button', `button-${variant}`, ...additionalClasses]" @click="handleClick" :to="to">
+  <button :class="['button', `button-${variant}`, `button-${color}`, ...additionalClasses]" @click="handleClick"
+    :to="to">
     <slot>Button</slot>
   </button>
 </template>
@@ -10,13 +11,15 @@ import { useRouter } from 'vue-router/auto';
 const router = useRouter();
 
 interface Props {
-  variant?: 'primary-green' | 'primary-blue' | string;
+  variant?: 'flat' | 'outlined' | 'filled' | string;
+  color?: 'primary-green' | 'primary-blue' | string;
   to?: string | null;
   additionalClasses?: (string | Record<string, boolean>)[];
 }
 
 const props = withDefaults(defineProps<Props>(), {
-  variant: 'primary-green',
+  variant: 'filled',
+  color: 'primary-green',
   to: null,
   additionalClasses: () => [] as (string | Record<string, boolean>)[],
 });
@@ -33,5 +36,5 @@ const handleClick = () => {
 </script>
 
 <style scoped lang="scss">
-@use "./Button.scss";
+@use "./IButton.scss";
 </style>

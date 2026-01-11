@@ -1,14 +1,14 @@
 <template>
   <div>
     <h1>Hello World Test</h1>
-    <Button @click="handleClick" />
-    <IconButton @click="handleClick" />
+    <i-button @click="handleClick" />
+    <i-icon-button @click="handleClick" />
   </div>
 </template>
 
 <script setup lang="ts">
-import Button from '@/componants/me/Button/Button.vue';
-import IconButton from '@/componants/me/IconButton/IconButton.vue';
+import IButton from '@/componants/me/IButton/IButton.vue';
+import IIconButton from '@/componants/me/IIconButton/IIconButton.vue';
 import router from '@/router';
 
 const handleClick = () => {

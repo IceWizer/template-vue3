@@ -1,0 +1,12 @@
+#!/bin/bash
+
+mkdir -p ./src/componants/me/$1
+cp ./src/componants/me/Template/Template.vue ./src/componants/me/$1/$1.vue
+cp ./src/componants/me/Template/Template.scss ./src/componants/me/$1/$1.scss
+cp ./src/componants/me/Template/Template.md ./src/componants/me/$1/$1.md
+
+sed -i 's/Template/'$1'/g' ./src/componants/me/$1/$1.vue
+sed -i 's/Template/'$1'/g' ./src/componants/me/$1/$1.scss
+sed -i 's/Template/'$1'/g' ./src/componants/me/$1/$1.md
+
+echo "Component $1 created successfully"

@@ -5,7 +5,7 @@
 
             </div>
             <div class="--i-header-content-right">
-                <IconButton v-if="isLoggedIn" variant="primary-green" icon="logout" to="/logout" rounded />
+                <i-icon-button v-if="isLoggedIn" variant="primary-green" icon="logout" to="/logout" rounded />
             </div>
         </div>
     </div>
@@ -13,7 +13,7 @@
 
 <script setup lang="ts">
 import { isUserLoggedIn } from '@/auth/utils';
-import IconButton from '@/componants/me/IconButton/IconButton.vue';
+import IIconButton from '@/componants/me/IIconButton/IIconButton.vue';
 import { computed } from 'vue';
 
 const isLoggedIn = computed(() => isUserLoggedIn());

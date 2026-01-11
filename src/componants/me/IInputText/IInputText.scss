@@ -1,0 +1,39 @@
+.--i-input-text {
+    position: relative; /* Establishes positioning context for the label */
+    width: 300px; /* Adjust based on your needs */
+    margin: 20px 0;
+
+    & label {
+        position: absolute; /* Positions label relative to .input-group */
+        left: 1rem; /* Aligns label horizontally with input's left padding */
+        font-size: 1rem;
+        color: #999;
+        pointer-events: none; /* Allows clicks to pass through to the input */
+        transition: 0.2s ease all; /* Smooth animation for focus/active states */
+        background-color: transparent;
+        z-index: 1;
+        top: 0rem;
+        font-size: 0.75rem;
+        background-color: white;
+        padding: 0 0.25rem;
+    }
+
+    & input:focus + label {
+        color: #2196F3; /* Highlight color on focus */
+    }
+
+    & input {
+        width: 100%;
+        padding: 1rem; /* Standard padding when label is active */
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        font-size: 1rem;
+        box-sizing: border-box; /* Ensures padding doesn't expand the input width */
+        background-color: transparent;
+    }
+
+    & input:focus {
+        outline: none;
+        border-color: #2196F3; /* Change border color on focus */
+    }
+}

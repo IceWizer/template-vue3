@@ -1,4 +1,4 @@
-import Button from './Button/Button.vue';
-import IconButton from './IconButton/IconButton.vue';
+import IButton from './IButton/IButton.vue';
+import IIconButton from './IIconButton/IIconButton.vue';
 
-export { Button, IconButton };
+export { IButton, IIconButton };

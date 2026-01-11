@@ -6,15 +6,15 @@
         <input type="email" placeholder="Email" name="email" />
         <input type="password" placeholder="Password" name="password" />
         <p v-if="error !== null" class="--i-login-error">{{ error }}</p>
-        <Button variant="primary-green" type="submit" :disabled="isLoading">Login</Button>
+        <i-button variant="primary-green" type="submit" :disabled="isLoading">Login</i-button>
       </form>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
-import Button from '@/componants/me/Button/Button.vue';
-import { useConnectionStore } from '@/stores/connection';
+import IButton from '@/componants/me/IButton/IButton.vue';
+import { useConnectionStore } from '@/stores/connection.store';
 import { ref } from 'vue';
 import { useRouter } from 'vue-router/auto';
 

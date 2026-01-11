@@ -1,17 +1,19 @@
 <template>
-  <Button :variant="variant" @click="handleClick" :to="to" :additional-classes="[{ 'icon-button-rounded': rounded }]">
+  <i-button :variant="variant" :color="color" @click="handleClick" :to="to"
+    :additional-classes="[{ 'icon-button-rounded': rounded }]">
     <component :is="icon.endsWith('icon') ? icon : icon + '-icon'" />
-  </Button>
+  </i-button>
 </template>
 
 <script setup lang="ts">
 import { useRouter } from 'vue-router/auto';
-import Button from '../Button/Button.vue';
+import IButton from '../IButton/IButton.vue';
 
 const router = useRouter();
 
 interface Props {
-  variant?: 'primary-green' | 'primary-blue' | string;
+  variant?: 'flat' | 'outlined' | 'filled' | string;
+  color?: 'primary-green' | 'primary-blue' | string;
   icon?: string;
   to?: string | null;
   rounded?: boolean;
@@ -26,17 +28,17 @@ const props = withDefaults(defineProps<Props>(), {
 
 const emit = defineEmits(['click']);
 
-const handleClick = () => {
+const handleClick = (event?: Event) => {
   if (props.to !== null) {
     router.push(props.to);
   } else {
-    emit('click');
+    emit('click', event);
   }
 };
 </script>
 
 <style scoped lang="scss">
-@use "./IconButton.scss";
+@use "./IIconButton.scss";
 </style>
 
 <style lang="scss">

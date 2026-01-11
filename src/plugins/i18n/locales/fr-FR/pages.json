@@ -1,0 +1,32 @@
+{
+    "dashboard": {
+        "forms": {
+            "name": {
+                "label": "Nom",
+                "placeholder": "Dupont"
+            },
+            "firstnames": {
+                "label": "Prénoms",
+                "placeholder": "Jean"
+            },
+            "birthname": {
+                "label": "Nom de naissance",
+                "placeholder": "Dupont"
+            },
+            "birthDate": {
+                "label": "Date de naissance"
+            },
+            "birthCertificate": {
+                "label": "Numéro de certificat de naissance",
+                "placeholder": "18"
+            },
+            "deathDate": {
+                "label": "Date de décès"
+            },
+            "deathCertificate": {
+                "label": "Numéro de certificat de décès",
+                "placeholder": "43"
+            }
+        }
+    }
+}

@@ -7,7 +7,7 @@
 </template>
 
 <script setup lang="ts">
-import { useConnectionStore } from '@/stores/connection';
+import { useConnectionStore } from '@/stores/connection.store';
 import { onMounted } from 'vue';
 import { useRouter } from 'vue-router/auto';
 
